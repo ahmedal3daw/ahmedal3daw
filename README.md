@@ -1,28 +1,42 @@
-# Hi there, I'm Ahmed (3DAWY) 👋
+# Hi there, I'm Ahmed Mohamed (3DAWY) 👋
 
-### 👨‍💻 Frontend Developer | AI Student at ERU 🇪🇬
+### 🤖 AI & Machine Learning Student | Full-Stack & Automation Developer 🇪🇬
 
-- 🚀 Currently working on: Web applications using **Angular** & **Firebase**.
-- 🌱 Learning: Advanced AI concepts and deep diving into Frontend performance.
-- 🏗️ Recent Projects: **Salsa** (E-commerce) & **Alomara** (Car Showroom).
-- 🏋️‍♂️ Outside of coding: I'm a gym enthusiast and a fan of GTA V.
-
----
-
-### 🛠️ Tech Stack
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
+- 🎓 **Education:** Sophomore in Artificial Intelligence at Egyptian Russian University (ERU).
+- 🔭 **Currently building:** Algorithmic trading bots (`egx-swing-scanner`), AI job-hunting agents, and automated SaaS workflows.
+- 🌱 **Deep-diving into:** Machine Learning, Deep Learning, Computer Vision, and scalable Backend architectures.
+- 💼 **Open to:** AI/ML Internships, Python Development, and Automation Freelance Projects.
+- ⚡ **Off-screen:** Weightlifting & bodybuilding enthusiast, and a GTA V veteran.
 
 ---
 
-### 📊 GitHub Stats
-![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=ahmedal3daw&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedal3daw&layout=compact&theme=radical)
+### 🛠️ Tech Stack & Tools
+
+**Languages & Databases**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**AI, Data & Automation**
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+**Web, Cloud & DevOps**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 ---
 
-### 📫 Connect with me
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">](https://linkedin.com/in/YOUR_LINKEDIN_HERE)
+### 🚀 Featured Projects
+
+- **[EGX Swing Scanner](https://github.com/ahmedal3daw/egx-swing-scanner):** Algorithmic stock scanner and backtester for the Egyptian Exchange (EGX30) using Python, pandas, and automated Telegram alerts via GitHub Actions.
+- **[WhatsApp AI Chatbot SaaS](https://github.com/ahmedal3daw/whatsapp-saas-backend):** Automated customer support backend integrating Meta WhatsApp Cloud
